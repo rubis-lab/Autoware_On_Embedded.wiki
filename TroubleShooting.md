@@ -22,7 +22,7 @@ cd /dev
 sudo chmod 777 ${port_name}
 ```
 
-## Install packages for velodyne lidar(21.7.27)
+### Install packages for velodyne lidar(21.7.27)
 ```
 sudo apt-get install ros-melodic-velodyne
 sudo apt-get install ros-melodic-velodyne-driver
