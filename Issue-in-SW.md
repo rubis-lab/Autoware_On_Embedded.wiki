@@ -22,7 +22,9 @@ Autoware 내에서 해당 모듈을 지워서 아마 원래 순서대로 (setup.
 - leaf size : 1
 - measurement range : 100
 
-TODO : ndt_mapping parameter 추가
+```diff
+- TODO : ndt_mapping parameter 추가
+```
 
 ## 제어 parameter tuning (Resolved)
 pure_pursuit은 특정 거리 내의 waypoint들을 확인하여 가장 작은 값으로 다음 속력을 결정한다.
